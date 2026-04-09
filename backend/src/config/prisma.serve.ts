@@ -1,6 +1,6 @@
 import { Injectable, OnModuleDestroy, OnModuleInit } from "@nestjs/common";
 import { defineConfig, env } from "prisma/config";
-import { PrismaClient } from '@prisma/client';
+import { PrismaClient } from '../../../src/generated';
 
 
 export default defineConfig({
