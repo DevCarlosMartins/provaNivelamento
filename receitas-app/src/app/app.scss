@@ -1,0 +1,124 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f9f9f9;
+    color: #222;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+h1 { font-size: 1.8rem; color: #1A1A2E; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+
+    th {
+        background: #1A1A2E;
+        color: #fff;
+        padding: 12px 16px;
+        text-align: left;
+        font-size: .9rem;
+    }
+
+    td {
+        padding: 12px 16px;
+        border-bottom: 1px solid #eee;
+        font-size: .9rem;
+    }
+
+    tr:last-child td { 
+        border-bottom: none; 
+    }
+
+    tr:hover td { 
+        background: #f5f5f5; 
+    }
+}
+
+.field {
+    margin-bottom: 18px;
+
+    label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+        font-size: .9rem;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1rem;
+        transition: border-color .2s;
+        &:focus { outline: none; border-color: #2980B9; }
+    }
+}
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.btn-primary {
+    background: #C0392B; color: #fff; border: none;
+    padding: 10px 20px; border-radius: 6px;
+    font-weight: 600; cursor: pointer; text-decoration: none;
+    &:hover { background: #A93226; }
+    &:disabled { opacity: .6; cursor: not-allowed; }
+}
+
+.btn-cancel {
+    background: #eee; color: #333; border: none;
+    padding: 10px 20px; border-radius: 6px;
+    font-weight: 600; cursor: pointer;
+    &:hover { background: #ddd; }
+}
+
+.btn-edit {
+    background: #2980B9; color: #fff; border: none;
+    padding: 6px 14px; border-radius: 5px; cursor: pointer;
+    margin-right: 6px;
+    &:hover { background: #2471A3; }
+}
+
+.btn-delete {
+    background: #E74C3C; color: #fff; border: none;
+    padding: 6px 14px; border-radius: 5px; cursor: pointer;
+    &:hover { background: #C0392B; }
+}
+
+.loading { 
+    text-align: center; 
+    padding: 40px; 
+    color: #888; 
+}
+
+.empty { 
+    text-align: center; 
+    padding: 40px; 
+    color: #aaa; 
+}
+
+.error { 
+    color: #E74C3C; 
+    font-size: .85rem; 
+    margin-top: 4px; 
+}
